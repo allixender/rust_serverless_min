@@ -40,3 +40,11 @@ https://rustless-3qqsqbdsuq-uc.a.run.app
 ## Contributing
 
 Any ideas to improve or changes requested can be made via the repo's issues or pull request section and are welcome.
+
+## MORE INFO ALEX
+
+- https://www.jhanley.com/blog/google-cloud-run-rust-hello-world-part-1/
+- https://loige.co/building_x86_rust-containers-from-mac-silicon/
+- https://kerkour.com/rust-small-docker-image
+
+
