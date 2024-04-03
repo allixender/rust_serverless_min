@@ -33,9 +33,7 @@ RUN mkdir /app
 COPY . /app/
 
 # RUN cd /app/ && cargo build --release
-RUN   --mount=type=cache,target=/app/target \
-      --mount=type=cache,target=/usr/local/cargo/registry \
-      cd /app/ && cargo build --target x86_64-unknown-linux-musl --release \
+RUN cd /app/ && cargo build --target x86_64-unknown-linux-musl --release \
        && cp /app/target/x86_64-unknown-linux-musl/release/rustless /app/rustless
 
 
