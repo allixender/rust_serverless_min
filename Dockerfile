@@ -58,7 +58,7 @@ RUN mkdir /app
 
 # Copy our build
 # COPY --from=builder /app/target/release/rustless /app/rustless
-COPY --from=builder /app/target/x86_64-unknown-linux-musl/release/rustless /app/rustless
+COPY --from=builder /app/rustless /app/rustless
 
 WORKDIR /app
 
